@@ -5,7 +5,8 @@ import "./App.css";
 export default function App() {
   const [logs, setLogs] = useState([]);
 
-  const backendUrl = "http://localhost:8080";
+  const backendUrl =
+    "https://microservice-monitoring-backend-production.up.railway.app";
 
   const callService = async (path, serviceName) => {
     try {
